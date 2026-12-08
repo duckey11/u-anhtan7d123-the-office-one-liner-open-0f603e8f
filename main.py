@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "I finished the quarterly report a day early to impress my boss. "
-    "She was so impressed, she handed me next quarter's."
+    "She was so impressed, she rewarded me with next quarter's."
 )
 
 OUTPUT_DIR = "/output"
